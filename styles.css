@@ -57,6 +57,7 @@ body {
   border-radius: 999px;
   border: 2px solid rgba(23, 32, 51, 0.14);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18);
+  transform: translateY(-4px);
 }
 
 .header-actions {
