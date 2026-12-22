@@ -24,7 +24,7 @@ const aboutModal = document.getElementById("aboutModal");
 const closeAboutBtn = document.getElementById("closeAboutBtn");
 
 let allGames = [...GAMES_CATALOG];
-const PAGE_SIZE = 10;
+const PAGE_SIZE = 12;
 let currentPage = 1;
 let activeCategory = "all";
 let searchQuery = "";
