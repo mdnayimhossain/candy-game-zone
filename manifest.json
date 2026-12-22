@@ -1,0 +1,9 @@
+{
+  "name": "Candy Game Zone",
+  "short_name": "CandyGames",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1226",
+  "theme_color": "#ff4d8d",
+  "description": "Play free offline-ready HTML5 games directly in your browser on phone, PC, or any device."
+}
