@@ -475,3 +475,58 @@ body {
 .cat-arrow:hover {
   transform: scale(1.1);
 }
+
+/* Floating Game Background Animation */
+.bg-anim {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-anim span {
+  position: absolute;
+  bottom: -60px;
+  font-size: 2rem;
+  opacity: 0.16;
+  animation: floatUpBg 18s linear infinite;
+}
+
+.bg-anim span:nth-child(1)  { left: 5%;  animation-duration: 16s; animation-delay: 0s;  font-size: 2.2rem; }
+.bg-anim span:nth-child(2)  { left: 14%; animation-duration: 21s; animation-delay: 2s;  font-size: 1.8rem; }
+.bg-anim span:nth-child(3)  { left: 23%; animation-duration: 19s; animation-delay: 4s;  font-size: 2.4rem; }
+.bg-anim span:nth-child(4)  { left: 32%; animation-duration: 23s; animation-delay: 1s;  font-size: 1.9rem; }
+.bg-anim span:nth-child(5)  { left: 41%; animation-duration: 15s; animation-delay: 3s;  font-size: 1.7rem; }
+.bg-anim span:nth-child(6)  { left: 50%; animation-duration: 22s; animation-delay: 5s;  font-size: 2.3rem; }
+.bg-anim span:nth-child(7)  { left: 60%; animation-duration: 18s; animation-delay: 2s;  font-size: 2.0rem; }
+.bg-anim span:nth-child(8)  { left: 69%; animation-duration: 20s; animation-delay: 6s;  font-size: 1.8rem; }
+.bg-anim span:nth-child(9)  { left: 78%; animation-duration: 17s; animation-delay: 1s;  font-size: 2.1rem; }
+.bg-anim span:nth-child(10) { left: 86%; animation-duration: 24s; animation-delay: 4s;  font-size: 2.2rem; }
+.bg-anim span:nth-child(11) { left: 93%; animation-duration: 19s; animation-delay: 3s;  font-size: 1.9rem; }
+.bg-anim span:nth-child(12) { left: 46%; animation-duration: 25s; animation-delay: 7s;  font-size: 2.5rem; }
+
+@keyframes floatUpBg {
+  0% {
+    transform: translateY(0) rotate(0deg) scale(0.9);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.18;
+  }
+  88% {
+    opacity: 0.16;
+  }
+  100% {
+    transform: translateY(-115vh) rotate(360deg) scale(1.1);
+    opacity: 0;
+  }
+}
+
+.topbar,
+.categories-wrap,
+.container,
+.footer {
+  position: relative;
+  z-index: 1;
+}
