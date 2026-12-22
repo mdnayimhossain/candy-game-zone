@@ -33,22 +33,26 @@ body {
   100% { background-position: 0% 50%; }
 }
 
-/* Floating Poki-style white pill navbar */
+/* Full-width floating navbar: Left brand, Middle search, Right buttons */
 .topbar {
   position: sticky;
-  top: 14px;
+  top: 12px;
   z-index: 30;
-  margin: 14px auto 8px;
-  padding: 8px 18px;
+  margin: 12px 24px 8px;
+  padding: 10px 22px;
   background: var(--white);
   border-radius: 999px;
-  box-shadow: 0 10px 28px rgba(15, 40, 55, 0.16);
+  box-shadow: 0 10px 28px rgba(15, 40, 55, 0.22);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 18px;
+}
+
+.header-actions {
   display: flex;
   align-items: center;
-  gap: 14px;
-  max-width: 92%;
-  flex-wrap: wrap;
-  justify-content: center;
+  gap: 10px;
 }
 
 .brand {
@@ -74,7 +78,9 @@ body {
 }
 
 .search-wrap {
-  width: 240px;
+  width: 100%;
+  max-width: 460px;
+  justify-self: center;
 }
 
 .search-wrap input {
