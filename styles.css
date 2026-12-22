@@ -135,9 +135,9 @@ body {
 
 .container {
   width: 100%;
-  max-width: 1360px;
+  max-width: 100%;
   margin: 0 auto;
-  padding: 6px 20px 36px;
+  padding: 6px 24px 36px;
   flex: 1;
 }
 
@@ -167,11 +167,11 @@ body {
   border-radius: 999px;
 }
 
-/* Uniform 4-column grid (12 games per page, same size) */
+/* Uniform 6-column grid (18 games per page, same size) */
 .games-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 14px;
 }
 
 .game-card {
