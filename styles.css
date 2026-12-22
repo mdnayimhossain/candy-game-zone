@@ -36,9 +36,9 @@ body {
 /* Individual bordered pills: Left brand, Middle search, Right buttons */
 .topbar {
   position: sticky;
-  top: 8px;
+  top: 12px;
   z-index: 30;
-  margin: 8px 24px 4px;
+  margin: 12px 24px 8px;
   padding: 0;
   background: transparent;
   box-shadow: none;
@@ -488,7 +488,7 @@ body {
   flex: 1;
   min-width: 0;
   justify-content: flex-start;
-  padding: 4px 4px 10px;
+  padding: 8px 4px 14px;
 }
 
 .cat-arrow {
